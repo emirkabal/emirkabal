@@ -1,15 +1,15 @@
 # Hi, I'm Emir 👋
 
-I'm a software engineer from Türkiye, also known as **Kabal**.
+I'm a software developer from Türkiye, also known as **Kabal**.
 
-I specialize in backend development, infrastructure, and building scalable applications. I have experience developing and maintaining software used by thousands of people, with a focus on performance, reliability, and simplicity.
+I build and maintain software products, with a particular interest in backend development, infrastructure, and distributed systems.
 
 ### Projects
 
-- **[Kabal's Bot](https://kabals.app)**: A multipurpose Discord bot serving over 100,000 servers.
-- **[Better Videos for Instagram](https://github.com/emirkabal/better-videos-for-instagram)**: An open-source browser extension used by over 50,000 people.
-- **[Fexmetrics](https://fexmetrics.com)**: A server analytics platform for FiveM.
-- **[Masterscore](https://masterscore.org)**: A movie and TV show discovery and rating platform.
+- **[Kabal's Bot](https://kabals.app)** — A multipurpose Discord bot serving over 130,000 servers.
+- **[Better Videos for Instagram](https://github.com/emirkabal/better-videos-for-instagram)** — An open-source browser extension with over 50,000 users.
+- **[Fexmetrics](https://fexmetrics.com)** — A server analytics platform for FiveM.
+- **[Masterscore](https://masterscore.org)** — A movie and TV show discovery and rating platform.
 
 ### Contact
 
