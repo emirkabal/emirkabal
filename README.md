@@ -6,10 +6,10 @@ I build and maintain software products, with a particular interest in backend de
 
 ### Projects
 
-- **[Kabal's Bot](https://kabals.app)** — A multipurpose Discord bot serving over 130,000 servers.
-- **[Better Videos for Instagram](https://github.com/emirkabal/better-videos-for-instagram)** — An open-source browser extension with over 50,000 users.
-- **[Fexmetrics](https://fexmetrics.com)** — A server analytics platform for FiveM.
-- **[Masterscore](https://masterscore.org)** — A movie and TV show discovery and rating platform.
+- **[Kabal's Bot](https://kabals.app)**: A multipurpose Discord bot serving over 130,000 servers.
+- **[Better Videos for Instagram](https://github.com/emirkabal/better-videos-for-instagram)**: An open-source browser extension with over 50,000 users.
+- **[Fexmetrics](https://fexmetrics.com)**: A server analytics platform for FiveM.
+- **[Masterscore](https://masterscore.org)**: A movie and TV show discovery and rating platform.
 
 ### Contact
 
